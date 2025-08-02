@@ -1,0 +1,124 @@
+{
+  "id": {
+    "type": "number",
+    "random": true
+  },
+  "name": {
+    "type": "string",
+    "random": true
+  },
+  "users": {
+    "type": "array",
+    "elementType": "object",
+    "length": {
+      "min": 2,
+      "max": 4
+    },
+    "random": true,
+    "objectConfig": {
+      "objectSchema": {
+        "id": {
+          "type": "number",
+          "random": true,
+          "min": 1,
+          "max": 1000
+        },
+        "name": {
+          "type": "string",
+          "random": true
+        },
+        "email": {
+          "type": "string",
+          "random": true
+        },
+        "active": {
+          "type": "boolean",
+          "random": true
+        },
+        "score": {
+          "type": "number",
+          "random": true,
+          "min": 0,
+          "max": 100
+        }
+      }
+    }
+  },
+  "mixedData": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 3,
+      "max": 6
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string",
+        "number",
+        "boolean",
+        "array"
+      ],
+      "typeConfigs": {
+        "string": {},
+        "number": {
+          "min": 1,
+          "max": 999
+        },
+        "boolean": {},
+        "array": {
+          "elementType": "number",
+          "length": {
+            "min": 1,
+            "max": 3
+          },
+          "elementConfig": {
+            "min": 1,
+            "max": 10
+          }
+        }
+      }
+    }
+  },
+  "nestedObjects": {
+    "type": "array",
+    "elementType": "array",
+    "length": 2,
+    "random": true,
+    "nestedConfig": {
+      "elementType": "object",
+      "length": {
+        "min": 1,
+        "max": 3
+      },
+      "objectConfig": {
+        "objectSchema": {
+          "timestamp": {
+            "type": "number",
+            "random": true
+          },
+          "event": {
+            "type": "string",
+            "random": true
+          },
+          "metadata": {
+            "type": "object",
+            "random": true,
+            "objectSchema": {
+              "source": {
+                "type": "string",
+                "random": true
+              },
+              "priority": {
+                "type": "number",
+                "random": true,
+                "min": 1,
+                "max": 5
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

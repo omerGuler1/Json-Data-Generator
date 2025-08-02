@@ -1,0 +1,63 @@
+{
+  "orderId": {
+    "type": "string",
+    "random": true
+  },
+  "customerId": {
+    "type": "number",
+    "random": true,
+    "min": 1000,
+    "max": 9999
+  },
+  "status": {
+    "type": "string",
+    "random": false,
+    "value": "processing"
+  },
+  "items": {
+    "type": "array",
+    "elementType": "object",
+    "length": {
+      "min": 1,
+      "max": 5
+    },
+    "random": true,
+    "objectConfig": {
+      "objectSchema": {
+        "productId": {
+          "type": "string",
+          "random": true
+        },
+        "quantity": {
+          "type": "number",
+          "random": true,
+          "min": 1,
+          "max": 10
+        },
+        "price": {
+          "type": "number",
+          "random": true,
+          "min": 10,
+          "max": 500
+        }
+      }
+    }
+  },
+  "total": {
+    "type": "number",
+    "random": true,
+    "min": 50,
+    "max": 2000
+  },
+  "paymentMethod": {
+    "type": "string",
+    "random": true
+  },
+  "_topicConfig": {
+    "topics": [
+      "/topic/orderProcessing",
+      "/topic/ecommerce/orders"
+    ],
+    "description": "E-commerce order processing events"
+  }
+}

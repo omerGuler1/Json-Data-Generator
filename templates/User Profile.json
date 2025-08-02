@@ -1,0 +1,27 @@
+{
+  "name": {
+    "type": "string",
+    "random": true
+  },
+  "age": {
+    "type": "number",
+    "random": true
+  },
+  "active": {
+    "type": "boolean",
+    "random": true
+  },
+  "email": {
+    "type": "string",
+    "random": true
+  },
+  "tags": {
+    "type": "array",
+    "elementType": "string",
+    "length": {
+      "min": 2,
+      "max": 4
+    },
+    "random": true
+  }
+}

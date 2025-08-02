@@ -1,0 +1,75 @@
+{
+  "deviceId": {
+    "type": "string",
+    "random": true
+  },
+  "status": {
+    "type": "string",
+    "random": false,
+    "value": "online"
+  },
+  "battery": {
+    "type": "number",
+    "random": true,
+    "min": 0,
+    "max": 100
+  },
+  "temperature": {
+    "type": "number",
+    "random": true,
+    "min": -10,
+    "max": 50
+  },
+  "location": {
+    "type": "object",
+    "random": true,
+    "objectSchema": {
+      "lat": {
+        "type": "number",
+        "random": true,
+        "min": -90,
+        "max": 90
+      },
+      "lng": {
+        "type": "number",
+        "random": true,
+        "min": -180,
+        "max": 180
+      }
+    }
+  },
+  "sensors": {
+    "type": "array",
+    "elementType": "object",
+    "length": {
+      "min": 2,
+      "max": 5
+    },
+    "random": true,
+    "objectConfig": {
+      "objectSchema": {
+        "sensorId": {
+          "type": "string",
+          "random": true
+        },
+        "value": {
+          "type": "number",
+          "random": true,
+          "min": 0,
+          "max": 1000
+        },
+        "unit": {
+          "type": "string",
+          "random": true
+        }
+      }
+    }
+  },
+  "_topicConfig": {
+    "topics": [
+      "/topic/deviceStatus",
+      "/topic/iot/devices"
+    ],
+    "description": "IoT device status and sensor readings"
+  }
+}

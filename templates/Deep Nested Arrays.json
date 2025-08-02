@@ -1,0 +1,78 @@
+{
+  "id": {
+    "type": "number",
+    "random": true
+  },
+  "name": {
+    "type": "string",
+    "random": true
+  },
+  "simpleArray": {
+    "type": "array",
+    "elementType": "string",
+    "length": {
+      "min": 2,
+      "max": 4
+    },
+    "random": true
+  },
+  "matrix2D": {
+    "type": "array",
+    "elementType": "array",
+    "length": 3,
+    "random": true,
+    "nestedConfig": {
+      "elementType": "number",
+      "length": 3,
+      "elementConfig": {
+        "min": 1,
+        "max": 9
+      }
+    }
+  },
+  "matrix3D": {
+    "type": "array",
+    "elementType": "array",
+    "length": 2,
+    "random": true,
+    "nestedConfig": {
+      "elementType": "array",
+      "length": 2,
+      "nestedConfig": {
+        "elementType": "number",
+        "length": 2,
+        "elementConfig": {
+          "min": 0,
+          "max": 1
+        }
+      }
+    }
+  },
+  "deeplyNested": {
+    "type": "array",
+    "elementType": "array",
+    "length": 2,
+    "random": true,
+    "nestedConfig": {
+      "elementType": "array",
+      "length": {
+        "min": 1,
+        "max": 2
+      },
+      "nestedConfig": {
+        "elementType": "array",
+        "length": {
+          "min": 1,
+          "max": 3
+        },
+        "nestedConfig": {
+          "elementType": "string",
+          "length": {
+            "min": 1,
+            "max": 2
+          }
+        }
+      }
+    }
+  }
+}

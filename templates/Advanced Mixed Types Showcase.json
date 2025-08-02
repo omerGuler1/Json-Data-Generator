@@ -1,0 +1,206 @@
+{
+  "id": {
+    "type": "number",
+    "random": true
+  },
+  "name": {
+    "type": "string",
+    "random": true
+  },
+  "identifiers": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 3,
+      "max": 6
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string",
+        "number"
+      ],
+      "typeWeights": {
+        "string": 60,
+        "number": 40
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "alphanumeric",
+          "length": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "number": {
+          "min": 100000,
+          "max": 999999,
+          "decimals": 0
+        }
+      }
+    }
+  },
+  "userInputs": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 4,
+      "max": 8
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string",
+        "number",
+        "boolean"
+      ],
+      "typeWeights": {
+        "string": 50,
+        "number": 30,
+        "boolean": 20
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "custom",
+          "customValues": [
+            "yes",
+            "no",
+            "maybe",
+            "hello world",
+            "test input",
+            "user@example.com",
+            "https://example.com"
+          ]
+        },
+        "number": {
+          "min": 0,
+          "max": 1000,
+          "decimals": 2,
+          "allowNegative": true
+        },
+        "boolean": {
+          "trueProbability": 70
+        }
+      }
+    }
+  },
+  "apiResponses": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 5,
+      "max": 10
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string",
+        "number",
+        "boolean",
+        "object"
+      ],
+      "typeWeights": {
+        "string": 35,
+        "number": 25,
+        "boolean": 15,
+        "object": 25
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "uuid"
+        },
+        "number": {
+          "min": 1,
+          "max": 10000,
+          "decimals": 0
+        },
+        "boolean": {
+          "trueProbability": 80
+        },
+        "object": {
+          "objectSchema": {
+            "status": {
+              "type": "string",
+              "random": true
+            },
+            "code": {
+              "type": "number",
+              "random": true,
+              "min": 200,
+              "max": 500
+            }
+          }
+        }
+      }
+    }
+  },
+  "communications": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 3,
+      "max": 5
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string"
+      ],
+      "typeWeights": {
+        "string": 100
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "email"
+        }
+      }
+    }
+  },
+  "endpoints": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 2,
+      "max": 4
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string"
+      ],
+      "typeWeights": {
+        "string": 100
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "url"
+        }
+      }
+    }
+  },
+  "measurements": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 5,
+      "max": 12
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "number"
+      ],
+      "typeWeights": {
+        "number": 100
+      },
+      "typeConfigs": {
+        "number": {
+          "min": 0,
+          "max": 1000,
+          "decimals": 3,
+          "allowNegative": false
+        }
+      }
+    }
+  }
+}

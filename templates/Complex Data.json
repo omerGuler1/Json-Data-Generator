@@ -1,0 +1,43 @@
+{
+  "id": {
+    "type": "number",
+    "random": true
+  },
+  "name": {
+    "type": "string",
+    "random": true
+  },
+  "coordinates": {
+    "type": "array",
+    "elementType": "number",
+    "length": 2,
+    "random": true,
+    "elementConfig": {
+      "min": -100,
+      "max": 100
+    }
+  },
+  "matrix": {
+    "type": "array",
+    "elementType": "array",
+    "length": 3,
+    "random": true,
+    "nestedConfig": {
+      "elementType": "number",
+      "length": 3,
+      "elementConfig": {
+        "min": 0,
+        "max": 10
+      }
+    }
+  },
+  "features": {
+    "type": "array",
+    "elementType": "string",
+    "length": {
+      "min": 3,
+      "max": 6
+    },
+    "random": true
+  }
+}

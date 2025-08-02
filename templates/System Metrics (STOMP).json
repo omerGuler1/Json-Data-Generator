@@ -1,0 +1,82 @@
+{
+  "hostname": {
+    "type": "string",
+    "random": true
+  },
+  "cpuUsage": {
+    "type": "number",
+    "random": true,
+    "min": 0,
+    "max": 100
+  },
+  "memoryUsage": {
+    "type": "number",
+    "random": true,
+    "min": 0,
+    "max": 100
+  },
+  "diskUsage": {
+    "type": "number",
+    "random": true,
+    "min": 0,
+    "max": 100
+  },
+  "networkIO": {
+    "type": "object",
+    "random": true,
+    "objectSchema": {
+      "bytesIn": {
+        "type": "number",
+        "random": true,
+        "min": 0,
+        "max": 1000000
+      },
+      "bytesOut": {
+        "type": "number",
+        "random": true,
+        "min": 0,
+        "max": 1000000
+      }
+    }
+  },
+  "processes": {
+    "type": "array",
+    "elementType": "mixed",
+    "length": {
+      "min": 3,
+      "max": 8
+    },
+    "random": true,
+    "mixedConfig": {
+      "mixedTypes": [
+        "string",
+        "number"
+      ],
+      "typeWeights": {
+        "string": 60,
+        "number": 40
+      },
+      "typeConfigs": {
+        "string": {
+          "pattern": "alphanumeric",
+          "length": {
+            "min": 4,
+            "max": 12
+          }
+        },
+        "number": {
+          "min": 100,
+          "max": 9999,
+          "decimals": 0
+        }
+      }
+    }
+  },
+  "_topicConfig": {
+    "topics": [
+      "/topic/systemMetrics",
+      "/topic/monitoring/servers"
+    ],
+    "description": "System performance and monitoring metrics"
+  }
+}

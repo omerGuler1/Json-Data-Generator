@@ -1,0 +1,46 @@
+{
+  "userId": {
+    "type": "number",
+    "random": true,
+    "min": 1000,
+    "max": 9999
+  },
+  "username": {
+    "type": "string",
+    "random": true
+  },
+  "email": {
+    "type": "string",
+    "random": true
+  },
+  "action": {
+    "type": "string",
+    "random": false,
+    "value": "user_created"
+  },
+  "timestamp": {
+    "type": "string",
+    "random": true
+  },
+  "metadata": {
+    "type": "object",
+    "random": true,
+    "objectSchema": {
+      "source": {
+        "type": "string",
+        "random": true
+      },
+      "ipAddress": {
+        "type": "string",
+        "random": true
+      }
+    }
+  },
+  "_topicConfig": {
+    "topics": [
+      "/topic/userCreated",
+      "/topic/userEvents"
+    ],
+    "description": "User creation and management events"
+  }
+}

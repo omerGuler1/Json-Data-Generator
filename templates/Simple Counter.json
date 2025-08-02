@@ -1,0 +1,14 @@
+{
+  "count": {
+    "type": "number",
+    "random": true
+  },
+  "timestamp": {
+    "type": "string",
+    "random": true
+  },
+  "active": {
+    "type": "boolean",
+    "random": true
+  }
+}
