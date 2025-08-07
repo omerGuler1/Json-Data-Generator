@@ -167,11 +167,11 @@ class WebSocketManager {
     });
   }
 
-  saveTemplate(name, fields) {
+  saveTemplate(name, template) {
     return this.send({
       type: 'template',
       name,
-      fields
+      template
     });
   }
 

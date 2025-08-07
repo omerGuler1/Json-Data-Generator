@@ -63,6 +63,8 @@ const NewTemplate = () => {
       type: 'string',
       random: true,
       value: '',
+      // Number-specific configuration
+      numberConfig: { min: 1, max: 100 },
       // Array-specific properties for unlimited depth
       elementType: 'string',
       length: { min: 1, max: 5 },
@@ -414,6 +416,12 @@ const NewTemplate = () => {
           random: field.random,
           ...(field.value && !field.random ? { value: field.value } : {})
         };
+
+        // Add number configuration for random number fields
+        if (field.type === 'number' && field.random && field.numberConfig) {
+          fieldConfig.min = field.numberConfig.min;
+          fieldConfig.max = field.numberConfig.max;
+        }
 
         // Build array configuration recursively
         if (field.type === 'array') {
@@ -2550,6 +2558,43 @@ const NewTemplate = () => {
                             placeholder={`Enter fixed ${field.type} value...`}
                             className="input-field text-sm"
                           />
+                        )}
+
+                        {/* Number Range Configuration */}
+                        {field.random && field.type === 'number' && (
+                          <div className="mt-3">
+                            <label className="block text-xs font-medium text-gray-600 mb-2">
+                              Number Range
+                            </label>
+                            <div className="grid grid-cols-2 gap-2">
+                              <div>
+                                <label className="block text-xs text-gray-500 mb-1">Min</label>
+                                <input
+                                  type="number"
+                                  value={field.numberConfig?.min || 1}
+                                  onChange={(e) => updateField(field.id, 'numberConfig', {
+                                    ...field.numberConfig,
+                                    min: parseInt(e.target.value) || 1
+                                  })}
+                                  placeholder="Min value"
+                                  className="input-field text-sm"
+                                />
+                              </div>
+                              <div>
+                                <label className="block text-xs text-gray-500 mb-1">Max</label>
+                                <input
+                                  type="number"
+                                  value={field.numberConfig?.max || 100}
+                                  onChange={(e) => updateField(field.id, 'numberConfig', {
+                                    ...field.numberConfig,
+                                    max: parseInt(e.target.value) || 100
+                                  })}
+                                  placeholder="Max value"
+                                  className="input-field text-sm"
+                                />
+                              </div>
+                            </div>
+                          </div>
                         )}
                       </div>
 
