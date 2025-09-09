@@ -115,7 +115,7 @@ class WebSocketManager {
   // Request templates explicitly
   requestTemplates() {
     return this.send({
-      type: 'get_templates'
+      type: 'templates'
     });
   }
 

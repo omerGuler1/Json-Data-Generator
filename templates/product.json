@@ -1,0 +1,26 @@
+{
+  "user": {
+    "type": "object",
+    "random": true,
+    "objectSchema": {
+      "id": {
+        "type": "number",
+        "random": true
+      },
+      "name": {
+        "type": "string",
+        "random": true
+      }
+    }
+  },
+  "age": {
+    "type": "number",
+    "random": true,
+    "min": 1,
+    "max": 100
+  },
+  "isValid": {
+    "type": "boolean",
+    "random": true
+  }
+}
