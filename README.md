@@ -794,7 +794,7 @@ send(data) {
 
 ---
 
-## 🧪 Testing & Development
+## Testing & Development
 
 ### **1. Manual Testing**
 ```bash
@@ -922,62 +922,9 @@ Solution:
 - Use React.memo for components
 - Add virtual scrolling for large lists
 ```
-
 ---
 
-## 📈 Metrics & Monitoring
-
-### **Code Quality Metrics**
-| Metric | Before Refactor | After Refactor | Improvement |
-|--------|----------------|---------------|-------------|
-| **Largest File** | 2,706 lines | 400 lines | 85% reduction |
-| **Server File** | 1,738 lines | 257 lines | 85% reduction |
-| **Modularity** | Monolithic | 5 modules | 5x better |
-| **Maintainability** | Difficult | Easy | Professional |
-
-### **Performance Characteristics**
-- **Real-time Latency**: < 10ms for local connections
-- **Concurrent Clients**: Tested with 100+ simultaneous connections  
-- **Generation Rate**: Configurable 1ms - 60s intervals
-- **Memory Usage**: Optimized with message limits & cleanup
-- **Protocol Overhead**: Minimal JSON (WebSocket) vs STOMP frames
-
-### **Architecture Benefits**
-- ✅ **Single Responsibility**: Each module has one clear purpose
-- ✅ **Loose Coupling**: Modules interact through clean interfaces
-- ✅ **High Cohesion**: Related functionality grouped together
-- ✅ **Extensibility**: Easy to add new data types, protocols
-- ✅ **Testability**: Individual modules can be tested separately
-
----
-
-## 🎯 Future Enhancements
-
-### **Planned Features**
-- **Database Integration**: PostgreSQL/MongoDB for data persistence
-- **Authentication**: User management and access control  
-- **Rate Limiting**: Configurable limits per client/session
-- **Analytics Dashboard**: Real-time metrics and visualization
-- **Template Versioning**: Git-like version control for templates
-- **Docker Support**: Containerization for easy deployment
-
-### **Scalability Roadmap**
-- **Redis Integration**: Distributed session management
-- **Load Balancing**: Multiple server instances with shared state
-- **Message Queues**: RabbitMQ/Apache Kafka integration
-- **Microservices**: Split into separate services per function
-- **Cloud Deployment**: AWS/Azure/GCP deployment configurations
-
-### **Protocol Extensions**
-- **REST API**: HTTP endpoints for programmatic access
-- **GraphQL**: Query-based data generation
-- **gRPC**: High-performance binary protocol
-- **MQTT**: IoT device integration
-- **Socket.IO**: Enhanced WebSocket features
-
----
-
-## 📚 Resources & References
+## Resources & References
 
 ### **Documentation**
 - **Project Repository**: https://github.com/omerfkrglr/json-data-generator-refactored
@@ -1000,30 +947,12 @@ Solution:
 - **Tailwind**: Utility-first CSS framework
 - **Browser DevTools**: Network monitoring and debugging
 
----
+<img width="1470" height="797" alt="Screenshot 2025-09-09 at 12 33 11" src="https://github.com/user-attachments/assets/3b2b2a03-28c2-4d1d-a6a1-6085b58a6095" />
+<img width="1470" height="797" alt="Screenshot 2025-09-09 at 12 33 17" src="https://github.com/user-attachments/assets/d6a05f0d-2741-49e4-8814-addd386a9da1" />
+<img width="1470" height="797" alt="Screenshot 2025-09-09 at 12 31 47" src="https://github.com/user-attachments/assets/7bc22984-6757-409c-aa79-f4673aa0b42f" />
+<img width="1470" height="797" alt="Screenshot 2025-09-09 at 12 31 54" src="https://github.com/user-attachments/assets/87d5fba5-5a57-4af2-afcf-9ba1516cb1fb" />
+<img width="857" height="810" alt="Screenshot 2025-09-09 at 12 34 42" src="https://github.com/user-attachments/assets/54941460-0925-4555-b9b3-6ddb3177b532" />
 
-## 🏆 Project Achievements
 
-### **Technical Excellence**
-- ✅ **Modern Architecture**: Modular, maintainable, scalable design
-- ✅ **Protocol Support**: Dual WebSocket + STOMP protocol implementation
-- ✅ **Real-time Performance**: Sub-10ms latency for data streaming
-- ✅ **Code Quality**: Professional-grade organization and documentation
 
-### **Innovation Highlights**  
-- ✅ **Hybrid Protocol**: Automatic client detection and routing
-- ✅ **Dynamic Templates**: Flexible JSON schema configuration
-- ✅ **Type Safety**: Comprehensive data type support with validation
-- ✅ **User Experience**: Intuitive UI with real-time feedback
 
-### **Engineering Practices**
-- ✅ **Design Patterns**: Singleton, Observer, Factory, Pub/Sub implementation
-- ✅ **Error Handling**: Graceful degradation and recovery
-- ✅ **Performance**: Memory management and resource optimization
-- ✅ **Documentation**: Comprehensive guides and API reference
-
----
-
-**Built with modern web technologies for real-time data generation and enterprise integration.**
-
-*This documentation covers the complete JSON Data Generator system - from installation to advanced usage, architecture to troubleshooting. For the most up-to-date information, refer to the project repository.*
